@@ -29,3 +29,6 @@ public/ocr/
 public/pdfjs/
 samples/out/
 dist-server
+
+.vercel
+.env*

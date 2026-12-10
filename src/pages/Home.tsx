@@ -10,10 +10,10 @@ export function PrivacyFacts() {
   return (
     <section className="privacy" id="privacy" aria-labelledby="privacy-h">
       <div>
-        <h2 id="privacy-h">Your statement never leaves this tab</h2>
+        <h2 id="privacy-h">A private converter: your statement is never uploaded</h2>
         <p className="lede small">
-          Most converters upload your PDF to their server. This one cannot: the site is a set of static files with no
-          backend to receive anything.
+          Many converters upload your PDF to a server. This one does not: it is a secure, offline-capable bank statement
+          converter made of static files, with no backend to receive anything.
         </p>
         <p className="more">
           <a href="/privacy">Read the privacy policy</a>

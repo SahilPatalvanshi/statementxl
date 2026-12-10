@@ -12,8 +12,8 @@ export const ROUTES: Route[] = [
   {
     kind: 'home',
     path: '/',
-    title: `Bank Statement PDF to Excel Converter, Free & Private | ${SITE.name}`,
-    description: `Convert any Indian bank statement PDF to Excel or CSV for free: SBI, HDFC, ICICI, Axis, Kotak and ${BANK_COUNT}+ banks. Works with password-protected and scanned PDFs. Runs in your browser, nothing is uploaded.`,
+    title: `Private Bank Statement to Excel Converter, No Upload | ${SITE.name}`,
+    description: `Free, private bank statement PDF to Excel and CSV converter. No upload, no sign-up, no tracking: SBI, HDFC, ICICI and ${BANK_COUNT}+ Indian banks are converted securely inside your browser.`,
   },
   ...BANK_PAGES.map(
     (page): Route => ({
@@ -21,7 +21,7 @@ export const ROUTES: Route[] = [
       path: page.path,
       page,
       title: `${cap(page.phrase)} to Excel Converter (Free, No Upload) | ${SITE.name}`,
-      description: `Convert your ${page.phrase} PDF to Excel or CSV in seconds. Free, works with password-protected and scanned ${page.label} statements, and runs in your browser so the file is never uploaded.`,
+      description: `Private ${page.phrase} to Excel and CSV converter. No upload, no sign-up: your PDF stays on your device. Free, with password-protected and scanned PDF support.`,
     }),
   ),
   {

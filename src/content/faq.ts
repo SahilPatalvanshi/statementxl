@@ -20,6 +20,18 @@ export const HOME_FAQ: QA[] = [
     a: `It depends on where the file goes. Most online converters upload your PDF to their server. ${SITE.name} does not: the conversion runs inside your browser tab, the site has no server that could receive the file, and the page blocks connections to any other website. You can switch off the internet after the page loads and it still works.`,
   },
   {
+    q: 'Is there a bank statement converter that does not upload my file?',
+    a: `Yes. ${SITE.name} is a no-upload bank statement converter: your PDF is processed on your own device by code running in the browser, and no copy goes to a server. There is also no sign-up, email or phone number to give.`,
+  },
+  {
+    q: 'Can I convert a bank statement to Excel offline?',
+    a: `Yes, for PDFs downloaded from net banking. Open ${SITE.name} once, wait a few seconds for the page to load fully, then turn off the internet and convert; Excel and CSV downloads still work. Scanned PDFs also need the text reader (about 7 MB), which downloads the first time you convert one, so stay online for scans.`,
+  },
+  {
+    q: 'What should I check before uploading a bank statement to any website?',
+    a: 'A bank statement shows your account number, address, balances, salary and who you pay. Before uploading it anywhere, check whether the file leaves your device, how long it is kept, who can read it and whether it can be deleted. A converter that works with the internet switched off is not sending your file anywhere at that moment.',
+  },
+  {
     q: 'Which Indian banks are supported?',
     a: `${COUNT}+ Indian banks, including SBI, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, Punjab National Bank, Bank of Baroda, Canara Bank, Union Bank of India, IDFC FIRST Bank, small finance banks, payments banks, foreign banks and large co-operative banks. The converter reads the table layout itself, so statements from banks not on the list usually work too.`,
   },

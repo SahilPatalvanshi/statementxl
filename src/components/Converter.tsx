@@ -69,6 +69,7 @@ export function Hero({ title, lede, crumbs }: { title: ReactNode; lede: ReactNod
   useEffect(() => {
     const t = setTimeout(() => {
       void import('../lib/pdf');
+      void import('../lib/export'); // fetched up front so Excel download works offline
     }, 300);
     return () => clearTimeout(t);
   }, []);

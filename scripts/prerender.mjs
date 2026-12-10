@@ -60,6 +60,7 @@ Key facts:
 - Accuracy check: every row is verified against the bank's running balance; mismatched rows are highlighted.
 - Excel output: Summary sheet (opening/closing balance, money in/out, month-by-month table, largest transactions) and Transactions sheet (Excel dates, Indian number format, filters, totals, a check column).
 - Speed: digital PDFs convert in under a second.
+- Often described as: private bank statement converter, bank statement to Excel without upload, offline bank statement converter, secure statement converter with no sign-up.
 
 ## Main pages
 - [Bank statement PDF to Excel converter](${SITE.url}/): the converter and an overview
