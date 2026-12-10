@@ -10,7 +10,7 @@ export const SITE = {
   /** Shown on the privacy page as the grievance contact. Leave empty until a real inbox exists. */
   contactEmail: '',
   /** Google Search Console "HTML tag" verification code (content="..."), optional. */
-  googleVerification: '',
+  googleVerification: 'Q8B1G8Zj8wAXIpLs1yvc2FHw9HL7XyS1xF1MFRcKs1k',
   /** Bing Webmaster Tools msvalidate.01 code, optional. */
   bingVerification: '',
   /** Date the content last changed, ISO. Shown on pages and in the sitemap. */
