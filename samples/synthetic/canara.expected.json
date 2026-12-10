@@ -1,0 +1,329 @@
+{
+ "bank": "Canara Bank",
+ "opening": 68713.12,
+ "newestFirst": false,
+ "txns": [
+  {
+   "date": "2024-04-02",
+   "debit": 14081,
+   "credit": null,
+   "balance": 54632.12,
+   "desc": "UPI/778456330299/SUNITA DEVI/swiggy@ybl/UPI"
+  },
+  {
+   "date": "2024-04-02",
+   "debit": null,
+   "credit": 1640.17,
+   "balance": 56272.29,
+   "desc": "NEFT CR-HDFC0000123-ACME TECHNOLOGIES PVT LTD-SALARY MAY 2024-N366313513368"
+  },
+  {
+   "date": "2024-04-02",
+   "debit": null,
+   "credit": 8915.81,
+   "balance": 65188.1,
+   "desc": "INT.PD:01-04-2024 TO 30-06-2024"
+  },
+  {
+   "date": "2024-04-02",
+   "debit": 10454.35,
+   "credit": null,
+   "balance": 54733.75,
+   "desc": "BIL/ONL/708072662353/CREDIT CARD/ZOMATO"
+  },
+  {
+   "date": "2024-04-03",
+   "debit": 7263.95,
+   "credit": null,
+   "balance": 47469.8,
+   "desc": "POS 7298 RELIANCE JIO BANGALORE IN"
+  },
+  {
+   "date": "2024-04-05",
+   "debit": 14374.5,
+   "credit": null,
+   "balance": 33095.3,
+   "desc": "POS 7286 AMAZON PAY BANGALORE IN"
+  },
+  {
+   "date": "2024-04-07",
+   "debit": 5187.82,
+   "credit": null,
+   "balance": 27907.48,
+   "desc": "POS 5245 BIGBASKET BANGALORE IN"
+  },
+  {
+   "date": "2024-04-07",
+   "debit": 2762.26,
+   "credit": null,
+   "balance": 25145.22,
+   "desc": "POS 1318 RAMESH KUMAR BANGALORE IN"
+  },
+  {
+   "date": "2024-04-07",
+   "debit": 8635.11,
+   "credit": null,
+   "balance": 16510.11,
+   "desc": "ACH D- TP ACH BAJAJ FINANCE-17032265663"
+  },
+  {
+   "date": "2024-04-07",
+   "debit": 6793.87,
+   "credit": null,
+   "balance": 9716.24,
+   "desc": "ACH D- TP ACH HDFC MF-128030061721"
+  },
+  {
+   "date": "2024-04-10",
+   "debit": null,
+   "credit": 18760.44,
+   "balance": 28476.68,
+   "desc": "CASH DEPOSIT BY SELF AT BRANCH 923"
+  },
+  {
+   "date": "2024-04-11",
+   "debit": 211.72,
+   "credit": null,
+   "balance": 28264.96,
+   "desc": "ACH D- TP ACH LIC OF INDIA-333394672721"
+  },
+  {
+   "date": "2024-04-11",
+   "debit": 11467.62,
+   "credit": null,
+   "balance": 16797.34,
+   "desc": "NEFT DR-ICIC0001234-ZOMATO-NETBANK, MUM-N866072297096-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-04-11",
+   "debit": 4733.1,
+   "credit": null,
+   "balance": 12064.24,
+   "desc": "NEFT DR-ICIC0001234-IRCTC-NETBANK, MUM-N914063215255-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-04-11",
+   "debit": null,
+   "credit": 54077.54,
+   "balance": 66141.78,
+   "desc": "IMPS-798241972923-SUNITA DEVI-SBIN0001234-XXXXXX7890-RENT SHARE"
+  },
+  {
+   "date": "2024-04-11",
+   "debit": null,
+   "credit": 57374.49,
+   "balance": 123516.27,
+   "desc": "INT.PD:01-04-2024 TO 30-06-2024"
+  },
+  {
+   "date": "2024-04-11",
+   "debit": 12736.71,
+   "credit": null,
+   "balance": 110779.56,
+   "desc": "POS 8695 UBER INDIA BANGALORE IN"
+  },
+  {
+   "date": "2024-04-11",
+   "debit": 35.89,
+   "credit": null,
+   "balance": 110743.67,
+   "desc": "NEFT DR-ICIC0001234-MAKEMYTRIP-NETBANK, MUM-N225805070716-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-04-12",
+   "debit": 7959.3,
+   "credit": null,
+   "balance": 102784.37,
+   "desc": "BIL/ONL/883394479751/ELECTRICITY/SUNITA DEVI"
+  },
+  {
+   "date": "2024-04-12",
+   "debit": 2977.76,
+   "credit": null,
+   "balance": 99806.61,
+   "desc": "ATM WDL 80673 MG ROAD BRANCH ATM"
+  },
+  {
+   "date": "2024-04-13",
+   "debit": 5248.45,
+   "credit": null,
+   "balance": 94558.16,
+   "desc": "NEFT DR-ICIC0001234-OLA-NETBANK, MUM-N901707768440-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-04-14",
+   "debit": 11605.65,
+   "credit": null,
+   "balance": 82952.51,
+   "desc": "UPI/792622685432/FLIPKART/sunitadevi@icici/UPI"
+  },
+  {
+   "date": "2024-04-14",
+   "debit": 376.52,
+   "credit": null,
+   "balance": 82575.99,
+   "desc": "NEFT DR-ICIC0001234-UBER INDIA-NETBANK, MUM-N201514627784-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-04-14",
+   "debit": null,
+   "credit": 49422.77,
+   "balance": 131998.76,
+   "desc": "NEFT CR-HDFC0000123-ACME TECHNOLOGIES PVT LTD-SALARY JUL 2024-N621971845626"
+  },
+  {
+   "date": "2024-04-15",
+   "debit": 8331.95,
+   "credit": null,
+   "balance": 123666.81,
+   "desc": "POS 4783 IRCTC BANGALORE IN"
+  },
+  {
+   "date": "2024-04-16",
+   "debit": null,
+   "credit": 12617.4,
+   "balance": 136284.21,
+   "desc": "INT.PD:01-04-2024 TO 30-06-2024"
+  },
+  {
+   "date": "2024-04-17",
+   "debit": 73.4,
+   "credit": null,
+   "balance": 136210.81,
+   "desc": "ACH D- TP ACH HDFC MF-777564074844"
+  },
+  {
+   "date": "2024-04-18",
+   "debit": 7892.82,
+   "credit": null,
+   "balance": 128317.99,
+   "desc": "ATM WDL 92919 MG ROAD BRANCH ATM"
+  },
+  {
+   "date": "2024-04-19",
+   "debit": 6859.41,
+   "credit": null,
+   "balance": 121458.58,
+   "desc": "BIL/ONL/264335513114/ELECTRICITY/HP PETROL PUMP"
+  },
+  {
+   "date": "2024-04-20",
+   "debit": 1152.91,
+   "credit": null,
+   "balance": 120305.67,
+   "desc": "UPI/32873302698/ZOMATO/apollopharmacy@ybl/UPI"
+  },
+  {
+   "date": "2024-04-21",
+   "debit": 12432.08,
+   "credit": null,
+   "balance": 107873.59,
+   "desc": "UPI/800636529922/MAKEMYTRIP/uberindia@okaxis/UPI"
+  },
+  {
+   "date": "2024-04-21",
+   "debit": null,
+   "credit": 50622.8,
+   "balance": 158496.39,
+   "desc": "NEFT CR-HDFC0000123-ACME TECHNOLOGIES PVT LTD-SALARY DEC 2024-N333113670349"
+  },
+  {
+   "date": "2024-04-21",
+   "debit": 402.16,
+   "credit": null,
+   "balance": 158094.23,
+   "desc": "UPI/709867384284/MAKEMYTRIP/uberindia@icici/UPI"
+  },
+  {
+   "date": "2024-04-23",
+   "debit": 5218.51,
+   "credit": null,
+   "balance": 152875.72,
+   "desc": "NEFT DR-ICIC0001234-FLIPKART-NETBANK, MUM-N952205777168-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-04-24",
+   "debit": null,
+   "credit": 45087.56,
+   "balance": 197963.28,
+   "desc": "IMPS-883074879646-SUNITA DEVI-SBIN0001234-XXXXXX7890-RENT SHARE"
+  },
+  {
+   "date": "2024-04-25",
+   "debit": 13720.19,
+   "credit": null,
+   "balance": 184243.09,
+   "desc": "POS 9577 IRCTC BANGALORE IN"
+  },
+  {
+   "date": "2024-04-25",
+   "debit": 7690.83,
+   "credit": null,
+   "balance": 176552.26,
+   "desc": "ATM WDL 46212 MG ROAD BRANCH ATM"
+  },
+  {
+   "date": "2024-04-25",
+   "debit": null,
+   "credit": 5767.32,
+   "balance": 182319.58,
+   "desc": "CASH DEPOSIT BY SELF AT BRANCH 288"
+  },
+  {
+   "date": "2024-04-26",
+   "debit": null,
+   "credit": 51805,
+   "balance": 234124.58,
+   "desc": "INT.PD:01-04-2024 TO 30-06-2024"
+  },
+  {
+   "date": "2024-04-26",
+   "debit": 13846.08,
+   "credit": null,
+   "balance": 220278.5,
+   "desc": "BIL/ONL/647016763687/MOBILE/ZOMATO"
+  },
+  {
+   "date": "2024-04-26",
+   "debit": 12903.53,
+   "credit": null,
+   "balance": 207374.97,
+   "desc": "POS 8264 BIGBASKET BANGALORE IN"
+  },
+  {
+   "date": "2024-04-26",
+   "debit": null,
+   "credit": 23276,
+   "balance": 230650.97,
+   "desc": "CASH DEPOSIT BY SELF AT BRANCH 108"
+  },
+  {
+   "date": "2024-04-27",
+   "debit": 7407.44,
+   "credit": null,
+   "balance": 223243.53,
+   "desc": "NEFT DR-ICIC0001234-ANIL TRADERS-NETBANK, MUM-N32811999320-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-04-29",
+   "debit": 4162.04,
+   "credit": null,
+   "balance": 219081.49,
+   "desc": "BIL/ONL/19778370857/MOBILE/RAMESH KUMAR"
+  },
+  {
+   "date": "2024-04-30",
+   "debit": 8913.09,
+   "credit": null,
+   "balance": 210168.4,
+   "desc": "NEFT DR-ICIC0001234-HP PETROL PUMP-NETBANK, MUM-N178503870964-INVOICE PAYMENT"
+  },
+  {
+   "date": "2024-05-01",
+   "debit": null,
+   "credit": 20506.96,
+   "balance": 230675.36,
+   "desc": "UPI/882675647735/RELIANCE JIO/dmart@oksbi/Payment from friend"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>OCR accuracy test (dev only)</title>
+    <style>
+      body { font: 14px system-ui, sans-serif; margin: 2rem; }
+      table { border-collapse: collapse; }
+      td, th { border: 1px solid #ccc; padding: 4px 8px; text-align: right; }
+      td:first-child, th:first-child { text-align: left; }
+    </style>
+  </head>
+  <body>
+    <h1>OCR accuracy test</h1>
+    <p>Compares OCR output against the PDF's own text layer. Dev server only.</p>
+    <p>
+      <label>Mode <select id="mode"><option value="clean">clean (digital render)</option><option value="scan">simulated scan (blur, noise, JPEG)</option></select></label>
+      <label>Scale <input id="scale" value="3" size="3"></label> <label>PSM <input id="psm" value="11" size="3"></label> <label>Files <input id="only" placeholder="all" size="20"></label> <button id="go">Run</button>
+    </p>
+    <pre id="log"></pre>
+    <div id="out"></div>
+    <script type="module" src="/src/dev/ocr-test.ts"></script>
+  </body>
+</html>

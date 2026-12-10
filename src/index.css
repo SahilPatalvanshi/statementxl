@@ -1,0 +1,84 @@
+@import '@fontsource/schibsted-grotesk/400.css';
+@import '@fontsource/schibsted-grotesk/500.css';
+@import '@fontsource/schibsted-grotesk/700.css';
+@import '@fontsource/schibsted-grotesk/800.css';
+
+:root {
+  --paper: #eef1ee;
+  --sheet: #ffffff;
+  --ink: #13233a;
+  --ink-2: #33445a;
+  --muted: #5d6a72;
+  --ledger: #1e6b52;
+  --ledger-soft: #e3efe9;
+  --rule: #cfe0d8;
+  --stamp: #b3261e;
+  --line: #d7ddd9;
+  --focus: #2f6fdb;
+
+  --f: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-4: clamp(2.3rem, 1.4rem + 3.6vw, 3.9rem);
+  --wrap: 1180px;
+
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--f);
+  font-size: 100%;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+ol,
+ul {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
