@@ -96,7 +96,7 @@ main > .pp,
 
 /* once a statement is converted, the sheet takes the full width */
 .hero.has-result {
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
   padding-top: clamp(1.5rem, 3vw, 2.5rem);
 }
@@ -661,7 +661,7 @@ main h2 {
 @media (max-width: 900px) {
   .hero,
   .privacy {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero h1 {
@@ -1247,7 +1247,7 @@ main > .pp {
 @media (max-width: 900px) {
   .xl,
   main > .pp {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .pp-toc {
@@ -1302,5 +1302,186 @@ main > .pp {
 
   .acc-table {
     font-size: 0.85rem;
+  }
+}
+
+/* ---------- phones ---------- */
+@media (max-width: 640px) {
+  /* comfortable tap targets */
+  .top nav a {
+    padding-block: 0.6rem;
+  }
+
+  .foot ul a {
+    display: inline-block;
+    padding-block: 0.3rem;
+  }
+
+  .actions,
+  .actions .btn {
+    width: 100%;
+  }
+
+  .pw-row,
+  .pw-row input,
+  .pw-row .btn {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* transactions read as cards instead of a sideways-scrolling table */
+  .result .table-wrap table,
+  .result .table-wrap tbody,
+  .result .table-wrap td {
+    display: block;
+  }
+
+  .result .table-wrap thead {
+    display: none;
+  }
+
+  .result .table-wrap tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'date balance'
+      'desc desc'
+      'debit credit';
+    gap: 0.15rem 0.75rem;
+    padding: 0.7rem 0.75rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .result .table-wrap tr:nth-child(even) {
+    background: #f7faf8;
+  }
+
+  .result .table-wrap tr.bad {
+    background: #fbeceb;
+  }
+
+  .result .table-wrap tbody td {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    min-width: 0;
+  }
+
+  .result td.date {
+    grid-area: date;
+  }
+
+  .result td.desc {
+    grid-area: desc;
+  }
+
+  .result td.dr {
+    grid-area: debit;
+    text-align: left;
+    font-weight: 700;
+  }
+
+  .result td.cr {
+    grid-area: credit;
+    font-weight: 700;
+  }
+
+  .result td.num:last-child {
+    grid-area: balance;
+    color: var(--muted);
+  }
+
+  .result td.num:last-child:not(:empty)::before {
+    content: 'Bal ';
+  }
+
+  /* accuracy table: one block per statement type */
+  .acc-table,
+  .acc-table tbody,
+  .acc-table tr,
+  .acc-table th,
+  .acc-table td {
+    display: block;
+  }
+
+  .acc-table thead {
+    display: none;
+  }
+
+  .acc-table tbody th {
+    padding-bottom: 0.2rem;
+  }
+
+  .acc-table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.2rem 0.75rem;
+    border: 0;
+  }
+
+  .acc-table td:last-child {
+    padding-bottom: 0.7rem;
+  }
+
+  .acc-table td::before {
+    color: var(--muted);
+  }
+
+  .acc-table td:nth-of-type(1)::before {
+    content: 'Amounts correct';
+  }
+
+  .acc-table td:nth-of-type(2)::before {
+    content: 'Dates correct';
+  }
+
+  .acc-table td:nth-of-type(3)::before {
+    content: 'Time';
+  }
+}
+
+@media (max-width: 380px) {
+  .top .brand {
+    font-size: 1.05rem;
+  }
+
+  .drop,
+  .panel {
+    padding-left: 4rem;
+    padding-right: 1rem;
+  }
+
+  .xl-cards b {
+    font-size: 0.8rem;
+  }
+
+  .xl-table th,
+  .xl-table td {
+    padding-inline: 0.35rem;
+  }
+
+  .xl-table th:last-child,
+  .xl-table td:last-child {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .result .table-wrap table {
+    font-variant-numeric: normal;
+  }
+}
+
+@media (max-width: 380px) {
+  .result {
+    padding-inline: 0.8rem;
+  }
+
+  .totals dd {
+    font-size: 1.05rem;
+  }
+
+  .totals > div + div {
+    padding-left: 0.6rem;
   }
 }
